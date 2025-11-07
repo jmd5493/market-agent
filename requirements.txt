@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+openai
+pandas
+jinja2
+weasyprint
+python-dotenv
+requests
+httpx>=0.27.0

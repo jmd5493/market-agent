@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Market Agent</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- TODO: Add styling framework or custom CSS. -->
+</head>
+<body style="font-family:system-ui,Arial,sans-serif; margin:2rem;">
+    <h1>{{ app_name }}</h1>
+    <p>{{ message }}</p>
+    <section>
+        <!-- TODO: Replace static examples with dynamic data; fetch via JS from /api/markets endpoints. -->
+        <h2>Example API Endpoints</h2>
+        <ul>
+            <li><code>GET /health</code> – basic health check</li>
+            <li><code>GET /api/markets/movers</code> – top movers (dummy data)</li>
+            <li><code>GET /api/markets/quote/AAPL</code> – single quote (dummy data)</li>
+        </ul>
+    </section>
+    <footer style="margin-top:3rem; font-size:0.85rem; color:#666;">
+        <!-- TODO: Add attribution, links, and documentation references. -->
+        <em>Scaffold generated {{ request.url.path }} - replace dummy data in app/services.</em>
+    </footer>
+</body>
+</html>
